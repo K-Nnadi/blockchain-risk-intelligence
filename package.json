@@ -1,0 +1,14 @@
+{
+  "name": "blockchain-risk-intelligence",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun run --parallel dev:api dev:web",
+    "dev:api": "bun run --filter api dev",
+    "dev:web": "bun run --filter web dev",
+    "build": "bun run --filter @bri/shared build && bun run --filter api build && bun run --filter web build",
+    "test": "bun run --filter api test",
+    "seed": "bun run --filter api seed",
+    "migration:run": "bun run --filter api migration:run"
+  }
+}

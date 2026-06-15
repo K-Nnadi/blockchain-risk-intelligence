@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-primary: #6366f1;
+  --color-primary-foreground: #ffffff;
+  --color-muted: var(--muted);
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+  --color-success: #22c55e;
+  --color-ring-track: var(--ring-track);
+  --color-flow-bg: var(--flow-bg);
+}
+
+/* Light */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+  --card: #ffffff;
+  --border: #e4e4e7;
+  --muted: #71717a;
+  --ring-track: #e4e4e7;
+  --flow-bg: #f4f4f5;
+}
+
+/* Dark */
+.dark {
+  --bg: #09090b;
+  --fg: #fafafa;
+  --card: #18181b;
+  --border: #27272a;
+  --muted: #a1a1aa;
+  --ring-track: #27272a;
+  --flow-bg: #18181b;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a1a1aa transparent;
+}
+
+.dark * {
+  scrollbar-color: #3f3f46 transparent;
+}
